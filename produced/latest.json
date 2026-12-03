@@ -1,27 +1,31 @@
 {
   "version": 2,
-  "created_at": "2026-12-03T01:04:14.017354+00:00",
-  "title": "POR QUE A BOLA FAZ CURVA NO FUTEBOL?",
-  "category": "FÍSICA NO FUTEBOL",
-  "trend": "tabela brasileirao",
-  "trend_confirmed": true,
+  "created_at": "2026-12-03T14:20:06.452873+00:00",
+  "title": "UM CICLONE GIRA AO CONTRÁRIO?",
+  "category": "CIÊNCIA DO TEMPO",
+  "trend": null,
+  "trend_confirmed": false,
   "trend_source": "https://trends.google.com/trending/rss?geo=BR",
   "trend_feed_error": null,
   "fact_sources": [
     {
-      "name": "MIT News",
-      "url": "https://news.mit.edu/2014/explained-how-does-soccer-ball-swerve-0617"
+      "name": "INMET",
+      "url": "https://portal.inmet.gov.br/glossario/tempo"
     },
     {
-      "name": "Universidade de Rochester",
-      "url": "https://www.rochester.edu/newscenter/what-is-magnus-effect-definition-how-to-curve-soccer-ball-709592/"
+      "name": "NOAA",
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-the-coriolis-effect"
+    },
+    {
+      "name": "NOAA — mito do ralo",
+      "url": "https://www.aoml.noaa.gov/hrd/tcfaq/F2.html"
     }
   ],
   "narrator": "pt-BR-FranciscaNeural",
-  "duration_s": 36.57,
-  "frames_rendered": 732,
-  "caption_words": 83,
-  "scenes": 8,
-  "video_sha256": "6873c7dd884a8969adb4749ff644f05b1605afc8f76a688c6025f6e91350ae68",
+  "duration_s": 46.24,
+  "frames_rendered": 925,
+  "caption_words": 106,
+  "scenes": 11,
+  "video_sha256": "1ce126e502ecf102b691d79c96cd57a6b7de47750c329103e780d0bbdb6eec25",
   "claim": "Google Trends sinaliza procura, não valida fatos. Roteiro pré-revisado com fontes específicas."
 }
