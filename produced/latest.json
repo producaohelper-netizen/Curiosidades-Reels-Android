@@ -1,27 +1,27 @@
 {
   "version": 2,
-  "created_at": "2026-12-21T21:02:24.744786+00:00",
-  "title": "POR QUE A BOLA FAZ CURVA NO FUTEBOL?",
-  "category": "FÍSICA NO FUTEBOL",
-  "trend": "guarani futebol clube",
+  "created_at": "2026-12-22T03:52:08.730129+00:00",
+  "title": "POR QUE UM SITE SAI DO AR?",
+  "category": "TECNOLOGIA EM ALTA",
+  "trend": "servidor público",
   "trend_confirmed": true,
   "trend_source": "https://trends.google.com/trending/rss?geo=BR",
   "trend_feed_error": null,
   "fact_sources": [
     {
-      "name": "MIT News",
-      "url": "https://news.mit.edu/2014/explained-how-does-soccer-ball-swerve-0617"
+      "name": "Cloudflare",
+      "url": "https://www.cloudflare.com/learning/performance/what-is-a-server/"
     },
     {
-      "name": "Universidade de Rochester",
-      "url": "https://www.rochester.edu/newscenter/what-is-magnus-effect-definition-how-to-curve-soccer-ball-709592/"
+      "name": "CISA",
+      "url": "https://www.cisa.gov/resources-tools/resources/understanding-denial-service-attacks"
     }
   ],
   "narrator": "pt-BR-FranciscaNeural",
-  "duration_s": 36.57,
-  "frames_rendered": 732,
-  "caption_words": 83,
-  "scenes": 8,
-  "video_sha256": "22773d5e40ebca66c24877324885f310d4476d432069187776ce123076e02e65",
+  "duration_s": 30.35,
+  "frames_rendered": 608,
+  "caption_words": 63,
+  "scenes": 7,
+  "video_sha256": "5b6954ee56ba4b6791a9922daf6985cd0c0c55368eec6331eb46943f1006c157",
   "claim": "Google Trends sinaliza procura, não valida fatos. Roteiro pré-revisado com fontes específicas."
 }
