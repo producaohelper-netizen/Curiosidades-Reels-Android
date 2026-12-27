@@ -1,27 +1,31 @@
 {
   "version": 2,
-  "created_at": "2026-12-27T02:29:23.404781+00:00",
-  "title": "NO ESPAÇO, O SOM SOME?",
-  "category": "CIÊNCIA ESPACIAL",
-  "trend": "lua",
-  "trend_confirmed": true,
+  "created_at": "2026-12-27T18:01:17.754492+00:00",
+  "title": "UM CICLONE GIRA AO CONTRÁRIO?",
+  "category": "CIÊNCIA DO TEMPO",
+  "trend": null,
+  "trend_confirmed": false,
   "trend_source": "https://trends.google.com/trending/rss?geo=BR",
   "trend_feed_error": null,
   "fact_sources": [
     {
-      "name": "NASA",
-      "url": "https://science.nasa.gov/solar-system/what-is-space/"
+      "name": "INMET",
+      "url": "https://portal.inmet.gov.br/glossario/tempo"
     },
     {
-      "name": "NASA — som no espaço",
-      "url": "https://www.nasa.gov/solar-system/sounds-of-space/"
+      "name": "NOAA",
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-the-coriolis-effect"
+    },
+    {
+      "name": "NOAA — mito do ralo",
+      "url": "https://www.aoml.noaa.gov/hrd/tcfaq/F2.html"
     }
   ],
   "narrator": "pt-BR-FranciscaNeural",
-  "duration_s": 24.15,
-  "frames_rendered": 484,
-  "caption_words": 49,
-  "scenes": 6,
-  "video_sha256": "76410e7fe55bafb9a1bd1f02a7ce06a9e1886a25930443dd9623828c5326ace0",
+  "duration_s": 46.24,
+  "frames_rendered": 925,
+  "caption_words": 106,
+  "scenes": 11,
+  "video_sha256": "1d99b875f62b6bd739ac36787728ab431650e986ba2824b038b29fc2fc89ddb2",
   "claim": "Google Trends sinaliza procura, não valida fatos. Roteiro pré-revisado com fontes específicas."
 }
