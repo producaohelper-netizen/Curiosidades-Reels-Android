@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "created_at": "2026-12-28T03:02:57.010085+00:00",
+  "created_at": "2026-12-28T22:22:31.225491+00:00",
   "title": "POR QUE A BOLA FAZ CURVA NO FUTEBOL?",
   "category": "FÍSICA NO FUTEBOL",
-  "trend": "jogador de futebol",
+  "trend": "futebol clube do porto x clube desportivo nacional",
   "trend_confirmed": true,
   "trend_source": "https://trends.google.com/trending/rss?geo=BR",
   "trend_feed_error": null,
@@ -22,6 +22,6 @@
   "frames_rendered": 732,
   "caption_words": 83,
   "scenes": 8,
-  "video_sha256": "88ac7b74863da17893f60600f69fe150e73a4eb0a128e7a8cf3ed1e1bcf41cfc",
+  "video_sha256": "c4ea8a9ce5268d97e28705390ed477137ba3ab1fbcd085457304b4f30e956e76",
   "claim": "Google Trends sinaliza procura, não valida fatos. Roteiro pré-revisado com fontes específicas."
 }
