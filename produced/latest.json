@@ -1,27 +1,27 @@
 {
   "version": 2,
-  "created_at": "2026-12-30T03:28:24.678527+00:00",
-  "title": "NO ESPAÇO, O SOM SOME?",
-  "category": "CIÊNCIA ESPACIAL",
-  "trend": "que lua estamos hoje",
+  "created_at": "2026-12-30T23:37:14.914878+00:00",
+  "title": "POR QUE UM SITE SAI DO AR?",
+  "category": "TECNOLOGIA EM ALTA",
+  "trend": "banco brb pix",
   "trend_confirmed": true,
   "trend_source": "https://trends.google.com/trending/rss?geo=BR",
   "trend_feed_error": null,
   "fact_sources": [
     {
-      "name": "NASA",
-      "url": "https://science.nasa.gov/solar-system/what-is-space/"
+      "name": "Cloudflare",
+      "url": "https://www.cloudflare.com/learning/performance/what-is-a-server/"
     },
     {
-      "name": "NASA — som no espaço",
-      "url": "https://www.nasa.gov/solar-system/sounds-of-space/"
+      "name": "CISA",
+      "url": "https://www.cisa.gov/resources-tools/resources/understanding-denial-service-attacks"
     }
   ],
   "narrator": "pt-BR-FranciscaNeural",
-  "duration_s": 24.15,
-  "frames_rendered": 484,
-  "caption_words": 49,
-  "scenes": 6,
-  "video_sha256": "7d18bbd1d395a4545f4dc0ed071aeaa049f0a8b6db418cf73b6f7128b78b0f12",
+  "duration_s": 30.35,
+  "frames_rendered": 608,
+  "caption_words": 63,
+  "scenes": 7,
+  "video_sha256": "a75f5563b62d8ea615542a8599ffe9e41e961fff425e9e064bb2dc880507f320",
   "claim": "Google Trends sinaliza procura, não valida fatos. Roteiro pré-revisado com fontes específicas."
 }
