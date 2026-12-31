@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "created_at": "2026-12-31T03:39:51.129254+00:00",
+  "created_at": "2026-12-31T19:47:54.527147+00:00",
   "title": "UM CICLONE GIRA AO CONTRÁRIO?",
   "category": "CIÊNCIA DO TEMPO",
-  "trend": null,
-  "trend_confirmed": false,
+  "trend": "ciclone no brasil",
+  "trend_confirmed": true,
   "trend_source": "https://trends.google.com/trending/rss?geo=BR",
   "trend_feed_error": null,
   "fact_sources": [
@@ -26,6 +26,6 @@
   "frames_rendered": 925,
   "caption_words": 106,
   "scenes": 11,
-  "video_sha256": "be0a024fdc91eb9ed672e3891e5c8b184d1cd2540ed2e47360e6605f6b494921",
+  "video_sha256": "bd008a9f657450fdd3f7acd9d64769d595aea7dbc16aedb7b6a7b5a70958f187",
   "claim": "Google Trends sinaliza procura, não valida fatos. Roteiro pré-revisado com fontes específicas."
 }
